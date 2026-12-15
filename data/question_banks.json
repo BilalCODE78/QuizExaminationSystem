@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "question_banks": [
+    {
+      "bank_id": "QB-SAMPLE-001",
+      "title": "Introduction to Programming & AI - Sample Bank",
+      "source_filename": "sample_questions.txt",
+      "upload_date": "2026-12-14T10:00:00",
+      "total_valid_questions": 5,
+      "desired_exam_question_count": 3,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which language is commonly used for AI development?",
+          "options": {
+            "A": "HTML",
+            "B": "Python",
+            "C": "CSS",
+            "D": "SQL"
+          },
+          "answer": "B"
+        },
+        {
+          "id": 2,
+          "question": "Which data structure follows the Last-In, First-Out (LIFO) principle?",
+          "options": {
+            "A": "Queue",
+            "B": "Linked List",
+            "C": "Stack",
+            "D": "Hash Table"
+          },
+          "answer": "C"
+        },
+        {
+          "id": 3,
+          "question": "What does JSON stand for?",
+          "options": {
+            "A": "JavaScript Object Notation",
+            "B": "Java Standard Output Network",
+            "C": "Joint Scripted Object Node",
+            "D": "Java Serialized Operation Name"
+          },
+          "answer": "A"
+        },
+        {
+          "id": 4,
+          "question": "Which Python keyword is used to define a class?",
+          "options": {
+            "A": "struct",
+            "B": "def",
+            "C": "object",
+            "D": "class"
+          },
+          "answer": "D"
+        },
+        {
+          "id": 5,
+          "question": "Which OOP concept allows a child class to inherit attributes and methods from a parent class?",
+          "options": {
+            "A": "Compilation",
+            "B": "Inheritance",
+            "C": "Serialization",
+            "D": "Recursion"
+          },
+          "answer": "B"
+        }
+      ]
+    }
+  ]
+}
