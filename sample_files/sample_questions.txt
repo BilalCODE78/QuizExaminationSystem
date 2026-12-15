@@ -1,0 +1,44 @@
+CS101 - Python & Computer Science Fundamentals
+Sample Question Bank (TXT Format - Style 1)
+
+Q1. Which language is commonly used for AI development?
+A. HTML
+B. Python
+C. CSS
+D. SQL
+Answer: B
+
+Q.2 Which Python data type is immutable?
+A. List
+B. Dictionary
+C. Tuple
+D. Set
+Ans: C
+
+Q3. What is the output of len("Python") in Python?
+A. 5
+B. 6
+C. 7
+D. 0
+Answer: B
+
+Q4. Which keyword is used to handle exceptions in Python?
+A. catch
+B. except
+C. error
+D. rescue
+Correct Answer: B
+
+Q5. Which file mode opens a file for reading text in Python?
+A. "w"
+B. "a"
+C. "r"
+D. "x"
+Answer: C
+
+Q6. What does the acronym CPU stand for?
+A. Central Processing Unit
+B. Computer Personal Unit
+C. Core Program Utility
+D. Central Peripheral Unit
+Ans: A

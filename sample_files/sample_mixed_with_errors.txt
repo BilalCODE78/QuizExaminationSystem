@@ -1,0 +1,42 @@
+Mixed Formatting & Validation Review Demo
+This file contains valid MCQs in mixed formats plus intentional errors for Teacher Dashboard review.
+
+Q1. Which command checks the current status of a Git repository?
+A. git log
+B. git status
+C. git branch
+D. git clone
+Answer: B
+
+2) Which Python keyword is used to define a function?
+(A) func
+(B) function
+(C) def
+(D) method
+Correct Answer: C
+
+Question 3: Which data structure maps keys to values in Python?
+a) List
+b) Tuple
+c) Set
+d) Dictionary
+Ans: D
+
+Q4. What is the main purpose of unit testing?
+A. To verify individual components behave as expected
+B. To replace version control
+C. To slow down software execution
+Answer: A
+
+Q5. Which extension is used for Python source code files?
+A. .java
+B. .py
+C. .cpp
+D. .html
+
+Q6. Which command checks the current status of a Git repository?
+A. git log
+B. git status
+C. git branch
+D. git clone
+Answer: B
